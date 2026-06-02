@@ -8,7 +8,6 @@ export default function Home() {
   return (
     <div className="showcase">
 
-      {/* ===== TELA 1 - FORMULÁRIO ===== */}
       <div className="phone">
         <main className="container">
           <button className="backButton" aria-label="Voltar">
@@ -79,7 +78,6 @@ export default function Home() {
         </main>
       </div>
 
-      {/* ===== TELA 2 - TELA INICIAL ===== */}
       <div className="phone">
         <main className="homeContainer">
           <div className="homeHeader">
